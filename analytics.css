@@ -1,0 +1,11 @@
+.analytics-panel[hidden]{display:none!important}
+.analytics-panel{position:fixed;z-index:9998;bottom:16px;left:50%;transform:translateX(-50%);width:min(640px,calc(100% - 24px));box-sizing:border-box;padding:16px 18px;background:#101d1a;color:#e7eee9;border:1px solid #497263;border-radius:12px;box-shadow:0 8px 36px #0008;font:14px/1.5 system-ui,sans-serif}
+.analytics-panel p{margin:0 0 12px;color:inherit;font:inherit}
+.analytics-panel strong{display:block;font-weight:650;margin-bottom:4px}
+.analytics-panel a{color:#bfdfca;text-decoration:underline}
+.analytics-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.analytics-actions button,.analytics-settings button{font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;border:1px solid #699283;background:#172a23;color:#e3f3e8;border-radius:6px;padding:10px 14px}
+.analytics-actions button:focus-visible,.analytics-settings button:focus-visible{outline:2px solid #b3e7ca;outline-offset:3px}
+.analytics-settings{margin-top:12px}
+.analytics-settings button{border:0;background:transparent;text-decoration:underline;color:inherit;padding:5px 0;font-weight:400}
+@media(max-width:480px){.analytics-panel{bottom:10px;font-size:13px;padding:13px}.analytics-actions button{flex:1}}
